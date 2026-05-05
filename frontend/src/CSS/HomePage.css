@@ -1,0 +1,39 @@
+/* HomePage — landing, create, join */
+
+.pg-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 2rem 1.25rem;
+  padding-top: max(2rem, env(safe-area-inset-top));
+  padding-bottom: max(2rem, env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, var(--color-cream-100) 0%, var(--color-cream-200) 100%);
+}
+
+.mascot-ring {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-secondary-light));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, .15);
+}
+
+.ring-star {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: var(--color-warning);
+}
+
+.ring-star--br {
+  top: auto;
+  bottom: -8px;
+}

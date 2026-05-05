@@ -1,0 +1,17 @@
+/* Timer */
+
+.timer {
+  font-weight: 800; font-size: 1.2rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full);
+  font-variant-numeric: tabular-nums;
+  transition: background 0.4s, color 0.4s;
+  white-space: nowrap;
+}
+
+.timer.green { background: #D1FAE5; color: #065F46; }
+.timer.yellow { background: #FEF3C7; color: #92400E; }
+.timer.red { background: #FEE2E2; color: #991B1B; }
+
+.timer.pulsing { animation: timerPulse 0.5s ease infinite alternate; }
+@keyframes timerPulse { from { transform: scale(1); } to { transform: scale(1.06); } }

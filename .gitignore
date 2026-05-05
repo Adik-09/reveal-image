@@ -1,0 +1,51 @@
+# --- Reveal Battle Global Gitignore ---
+
+# Environment & Secrets (NEVER COMMIT THESE)
+.env
+*.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+backend/db.sqlite3
+backend/staticfiles/
+backend/media/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+frontend/dist/
+frontend/dist-ssr/
+.eslintcache
+
+# Docker
+docker-compose.override.yml
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Misc
+.cache/
+.DS_Store

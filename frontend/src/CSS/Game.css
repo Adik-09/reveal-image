@@ -1,0 +1,130 @@
+/* Game shell — header, pre-round, hint card */
+
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+  background: var(--color-card);
+  border-bottom: 1.5px solid var(--color-card-border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  gap: 0.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .03);
+}
+
+.round-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--color-primary-dark);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.8rem;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+.round-pill-num {
+  font-size: 1rem;
+  color: #FDE68A;
+  font-variant-numeric: tabular-nums;
+}
+
+.lb-trigger {
+  width: 38px;
+  height: 38px;
+  background: var(--color-cream-50);
+  border: 1.5px solid var(--color-card-border);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+
+.lb-trigger:active {
+  background: var(--color-card-border);
+}
+
+/* Pre-round */
+.pre-round-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 1.25rem;
+  padding: 2rem 1rem;
+}
+
+.pre-round-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--color-text-muted);
+}
+
+.pre-round-title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 14vw, 4.5rem);
+  font-weight: 900;
+  line-height: 0.9;
+  text-transform: uppercase;
+  color: var(--color-primary-dark);
+  text-shadow: 2px 2px 0 var(--color-primary-light);
+  text-align: center;
+}
+
+.pre-round-sub {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.countdown-ring {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--color-card);
+  border: 3px solid var(--color-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px var(--color-primary-glow);
+}
+
+.countdown-num {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* Hint card */
+.hint-card {
+  background: var(--color-card);
+  border: 1.5px solid var(--color-card-border);
+  border-radius: var(--radius-card);
+  padding: 0.65rem 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .03);
+}
+
+.hint-card-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-bottom: 0.25rem;
+}

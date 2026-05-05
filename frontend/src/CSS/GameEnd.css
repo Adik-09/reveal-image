@@ -1,0 +1,21 @@
+/* GameEnd — podium & final standings */
+
+.podium {
+  display: flex; align-items: flex-end; justify-content: center;
+  gap: 0.65rem; padding: 1.5rem 0;
+}
+.podium-place { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+
+.podium-bar {
+  border-radius: 14px 14px 0 0;
+  display: flex; align-items: flex-end; justify-content: center;
+  padding-bottom: 0.75rem;
+  font-weight: 900; font-size: 1.4rem;
+  color: white; min-width: 76px;
+}
+.podium-1 .podium-bar { height: 150px; background: linear-gradient(180deg, #FDE68A, #F59E0B); }
+.podium-2 .podium-bar { height: 110px; background: linear-gradient(180deg, #E2E8F0, #94A3B8); }
+.podium-3 .podium-bar { height: 82px; background: linear-gradient(180deg, #FDBA74, #EA580C); }
+
+.podium-name { font-weight: 800; font-size: 0.85rem; text-align: center; }
+.podium-score { font-weight: 600; font-size: 0.78rem; color: var(--color-text-muted); }
